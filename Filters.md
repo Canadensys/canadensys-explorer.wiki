@@ -12,5 +12,12 @@ Specimen|Collection code|collectioncode|selection only
 Specimen|Catalognumber|catalognumber|%_
 Specimen|Collector|recordedby|%_%, suggestions
 Specimen|Collector number|recordnumber|%_
+Classification|Scientific name|scientificname|_%, suggestions
+Classification|Kingdom|kingdom|suggestions only
+Classification|Phylum|phylum|suggestions only
+Classification|Class|class|suggestions only
+Classification|Order|order|suggestions only
+Classification|Family|family|suggestions only
+Classification|Taxon rank|taxonrank|suggestions only 
 
 Legend: %\_ = ends with, \_% = starts with, %\_% = contains
