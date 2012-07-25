@@ -1,0 +1,4 @@
+Filters behavior and descriptions
+
+## Filter suggestions
+For some filters, a value suggestion list appears with the search box. This list is populated with the top 10 values for that filter (e.g. top 10 families). The top 10 is calculated based on the number of occurrences having that value. Once the user starts typing, the list is updated automatically with values that start with what the user has typed (e.g. top 10 families starting with "ca"). The user can select a value from the list. Doing so will populate the search box with the chosen value. The suggestion list is there for guidance only. For some filters, the user can submit an "incomplete" value if they want to (e.g. "Rosac").
