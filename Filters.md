@@ -18,6 +18,12 @@ Classification|Phylum|phylum|suggestions only
 Classification|Class|class|suggestions only
 Classification|Order|order|suggestions only
 Classification|Family|family|suggestions only
-Classification|Taxon rank|taxonrank|suggestions only 
+Classification|Taxon rank|taxonrank|suggestions only
+Location|Continent|continent|suggestions only
+Location|Country|country|suggestions only
+Location|State/Province|stateprovince|suggestions only
+Location|County|county|suggestions only
+Location|Locality|locality|%_%
+Location|Altitude|minimumelevationinmeters,maximumelevationinmeters|exact,between
 
 Legend: %\_ = ends with, \_% = starts with, %\_% = contains
