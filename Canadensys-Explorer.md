@@ -2,4 +2,5 @@ The Canadensys Explorer allows you to explore, filter, visualize and download al
 
 ## Table of contents
 * [Filters](Filters)
-* [Data-processing](Data processing)
+* [Download result](download-result)
+* [Data processing](data-processing)
