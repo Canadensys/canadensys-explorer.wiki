@@ -25,5 +25,8 @@ Location|State/Province|stateprovince|suggestions only
 Location|County|county|suggestions only
 Location|Locality|locality|%_%
 Location|Altitude|minimumelevationinmeters,maximumelevationinmeters|exact,between
+Date|Date|eventdate|exact,between
+Extra|Coordinates|-|boolean
+Extra|Image(s)|-|boolean 
 
 Legend: %\_ = ends with, \_% = starts with, %\_% = contains
