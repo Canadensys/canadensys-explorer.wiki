@@ -3,6 +3,9 @@ Filters behavior and descriptions
 ## Filter suggestions
 For some filters, a value suggestion list appears with the search box. This list is populated with the top 10 values for that filter (e.g. top 10 families). The top 10 is calculated based on the number of occurrences having that value. Once the user starts typing, the list is updated automatically with values that start with what the user has typed (e.g. top 10 families starting with "ca"). The user can select a value from the list. Doing so will populate the search box with the chosen value. The suggestion list is there for guidance only. For some filters, the user can submit an "incomplete" value if they want to (e.g. "Rosac").
 
+## Filter translations
+In order to query the data, the chosen filters must be translated into queries. To accomplish that, a simple rule is applied: all criteria are separated by 'OR' if they belong to the same field, and by 'AND' among different fields. So, if you filter for kingdom = 'Animalia', country = 'Canada', country = 'Norway', this will be interpreted as `kingdom = 'Animalia' AND (country = 'Canada' OR country = 'Norway')`.
+
 ## Supported filters and behavior
 Section|Filter|DarwinCore term|Remarks|
 :-----------|:-----------|:-----------|:-----------|
