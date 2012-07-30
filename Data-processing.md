@@ -8,3 +8,6 @@ The country will be processed using the library [gbif-parsers](http://code.googl
 The state/province will be processed using a library from Canadensys based on the [gbif-parsers](http://code.google.com/p/gbif-common-resources/). The processing will try to match the province with the official name through a controlled list. This list also includes the most common misspellings. This processing will only be applied if the country is set to Canada.
 ## Date
 The event date will be processed with a combination of Canadensys's library and the [ThreeTen](https://github.com/ThreeTen/threeten) library. The processing will try to standardize the data by splitting it into year/month/day in order to support partial date.
+
+## Latitude/Longitude
+The decimallatitude/decimallongitude will be processed using a Canadensys's library. The processing will make sure the coordinates are valid numbers. It will not validate the coordinates with the other fields of the record. This means that a point in Australia marked in Canada will be left in the system for the moment.
