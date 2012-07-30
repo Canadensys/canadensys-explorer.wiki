@@ -3,8 +3,8 @@ The goal of data processing is to help users to find the most accurate results. 
 ## Scientific name
 The scientific name will be processed using a library from [eCat](http://code.google.com/p/gbif-ecat/), a tool developed by GBIF. When possible, the authorship will be separated from the scientific name, and kept in a separate field. The _specie_ name will also be computed from the scientific name.
 ## Country
-The country will be processed using the library [gbif-parsers](http://code.google.com/p/gbif-common-resources/) from GBIF.
+The country will be processed using the library [gbif-parsers](http://code.google.com/p/gbif-common-resources/) from GBIF. The processing will try to match the country with the official name through a controlled list. This list also includes the most common misspellings.
 ## Canadian province
-The state/province will be processed using a library from Canadensys based on the [gbif-parsers](http://code.google.com/p/gbif-common-resources/). This processing will only be applied if the country is set to Canada.
+The state/province will be processed using a library from Canadensys based on the [gbif-parsers](http://code.google.com/p/gbif-common-resources/). The processing will try to match the province with the official name through a controlled list. This list also includes the most common misspellings. This processing will only be applied if the country is set to Canada.
 ## Date
-The event date will be processed with a combination of Canadensys's library and the [ThreeTen](https://github.com/ThreeTen/threeten) library.
+The event date will be processed with a combination of Canadensys's library and the [ThreeTen](https://github.com/ThreeTen/threeten) library. The processing will try to standardize the data by splitting it into year/month/day in order to support partial date.
