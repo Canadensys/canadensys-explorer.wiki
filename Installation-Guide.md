@@ -1,4 +1,4 @@
-This guide will explains the steps to install the Explorer on your own server.
+This guide will explains the steps to install the Explorer on your own server. Sadly, this is not as easy as it should be and installing all the software stack can be very time consuming depending of your environment. Try it at your own risk, but you can always contact us.
 
 # Dependencies
 In order to properly install the Explorer, you must install and configure the following software:
@@ -12,10 +12,12 @@ In order to properly install the Explorer, you must install and configure the fo
 
 # Explorer configuration
 ## Database setup
-Simply run the script `createTablesPublicSchema-portal.sql` located in the `test/resources` folder.
+1. Run the script `createTablesPublicSchema-portal.sql` located in the `test/resources` folder.
+1. Run the script `createTablesPublicSchema-portal-geospatial.sql` located in the `test/resources` folder.
 
-## Core system
-All configurations are located in the file `portal-config.properties`.
+## System configuration
+1. Edit the file `portal-config.properties` to reflect your environment.
+1. Change the variable `tiler_domain` to your own domain in the function `setupMap` of the file `map-view.js`.
 
-## Map support
-The configure the map support you need to change the file `map-view.js`. In the function function `setupMap`, you will need to change the variable `tiler_domain` to your own domain.
+# Add data
+Unfortunately, the software to translate DarwinCore archive into the Explorer's database is not yet available on GitHub. If you are confident about your data there is an alternative. You could use the [DarwinCoreArchive2SQL](http://code.google.com/p/canadensys/wiki/dwca2sql) tool to transfer you DarwinCore archive into the `occurrence_raw` table. Then, you could write a simple program to fill the `occurrence` table. All the methods are available in the Explorer to load the raw model and save the occurrence model.
