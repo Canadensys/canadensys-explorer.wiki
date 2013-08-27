@@ -9,7 +9,7 @@ In order to query the data, the chosen filters must be translated into queries. 
 ## Supported filters and behavior
 Section|Filter|DarwinCore term|Remarks|
 :-----------|:-----------|:-----------|:-----------|
-Dataset|Data publisher|institutioncode|selection only
+Dataset|Institution|institutioncode|selection only
 Dataset|Dataset name|datasetname|selection only
 Specimen|Collection code|collectioncode|selection only
 Specimen|Catalognumber|catalognumber|%_
