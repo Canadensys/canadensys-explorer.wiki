@@ -10,7 +10,9 @@ In order to properly install the Explorer, you must install and configure the fo
 ## Map support
 * [Windshaft](https://github.com/Vizzuality/Windshaft) and all dependencies
 
-# Explorer configuration
+# Explorer setup
+[Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup)
+
 ## Database setup
 1. Run the script `createTablesPublicSchema-portal.sql` located in the `test/resources` folder.
 1. Run the script `createTablesPublicSchema-portal-geospatial.sql` located in the `test/resources` folder.
