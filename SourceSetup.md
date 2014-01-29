@@ -16,22 +16,29 @@ git clone git@github.com:Canadensys/canadensys-explorer.git
 ```
 
 ## Gradle targets
-### Create an Eclipse project:
+### Create Eclipse project
 ```bash
 gradle eclipse
 ```
 
-Run unit tests:
+### Run unit tests
 ```bash
 gradle clean test
 ```
 
-Run unit tests:
+### Run the web application locally
+This target will build and deploy the war file locally in an embedded Tomcat using an embedded H2 database.
 ```bash
-gradle clean test
+gradle clean --daemon runLocal
 ```
 
-Build the application web application:
+### Run integration tests
+This target will build and deploy the war file locally and run some automated tests in a spawned browser window (Firefox).
+```bash
+gradle clean --daemon runIntegrationTest
+```
+
+### Build the application web application
 ```bash
 gradle clean buildProduction
 ```
