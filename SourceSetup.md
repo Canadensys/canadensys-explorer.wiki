@@ -6,3 +6,19 @@ canadensys-view-includes
 git clone git@github.com:Canadensys/canadensys-view-includes.git
 ```
 
+## The project
+Checkout the code:
+```bash
+git clone git@github.com:Canadensys/canadensys-explorer.git
+```
+
+Create an Eclipse project:
+```bash
+gradle eclipse
+```
+
+Build the application web application:
+```bash
+gradle clean buildProduction
+```
+
