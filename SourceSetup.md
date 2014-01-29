@@ -27,18 +27,19 @@ gradle clean test
 ```
 
 ### Run the web application locally
-This target will build and deploy the war file locally in an embedded Tomcat using an embedded H2 database.
+This target will build and deploy the war file locally in an embedded Tomcat using an embedded H2 database. The configuration files are taken from `config/local` folder.
 ```bash
 gradle clean --daemon runLocal
 ```
 
 ### Run integration tests
-This target will build and deploy the war file locally and run some automated tests in a spawned browser window (Firefox).
+This target will use the `runLocal` target and run some automated tests in a spawned browser window (Firefox).
 ```bash
 gradle clean --daemon runIntegrationTest
 ```
 
 ### Build the application web application
+The configuration files are taken from `config/production` folder.
 ```bash
 gradle clean buildProduction
 ```
