@@ -6,14 +6,14 @@ canadensys-view-includes
 git clone git@github.com:Canadensys/canadensys-view-includes.git
 ```
 
-## Gradle
-The Explorer uses [Gradle](http://www.gradle.org/) as build management tool.
-
 ## The project
 Checkout the code:
 ```bash
 git clone git@github.com:Canadensys/canadensys-explorer.git
 ```
+
+## Gradle
+The Explorer uses [Gradle](http://www.gradle.org/) as build management tool.
 
 ## Gradle targets
 ### Create Eclipse project
