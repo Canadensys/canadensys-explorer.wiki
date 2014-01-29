@@ -27,7 +27,7 @@ gradle clean test
 ```
 
 ### Run the web application locally
-This target will build and deploy the war file locally in an embedded Tomcat using an embedded H2 database. The configuration files are taken from `config/local` folder.
+This target will build and deploy the war file locally in an embedded Tomcat using an embedded H2 database. The configuration files (`portal-config.properties` and `data-source.xml`) are taken from `config/local`. If you wish to run the Web app locally but connect to a non-embedded database, remove or rename the file `config/local/data-source.xml` and fill the `config/local/portal-config.properties` file properly.
 ```bash
 gradle clean --daemon runLocal
 ```
