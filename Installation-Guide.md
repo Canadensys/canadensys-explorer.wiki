@@ -6,18 +6,19 @@ In order to properly install the Explorer, you must install and configure the fo
 * [Apache Server 2.2](http://httpd.apache.org/)
 * [Tomcat 6](http://tomcat.apache.org/)
 * [Postgresql 9.1](http://www.postgresql.org/)
+* [Postgis 2.1](http://postgis.net/)
 
 ## Map support
 * [Windshaft](https://github.com/Vizzuality/Windshaft) and all dependencies
 
 # Explorer setup
+## Source
 [Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup)
 
 ## Database setup
-1. Run the script `createTablesPublicSchema-portal.sql` located in the `test/resources` folder.
-1. Run the script `createTablesPublicSchema-portal-geospatial.sql` located in the `test/resources` folder.
+Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
-## System configuration
+## Configurations
 1. Edit the file `portal-config.properties` to reflect your environment.
 1. Change the variable `tiler_domain` to your own domain in the function `setupMap` of the file `map-view.js`.
 
