@@ -13,13 +13,13 @@ In order to properly install the Explorer, you must install and configure the fo
 
 # Explorer setup
 ## Source
-[Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup)
+See how to setup the source code in the [Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup) section.
 
 ## Database setup
 Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 ## Configurations
-1. Edit the file `portal-config.properties` to reflect your environment.
+1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
 1. Change the variable `tiler_domain` to your own domain in the function `setupMap` of the file `map-view.js`.
 
 # Add data
