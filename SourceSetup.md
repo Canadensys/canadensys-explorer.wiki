@@ -7,7 +7,7 @@ git clone git@github.com:Canadensys/canadensys-view-includes.git
 ```
 
 ## Gradle
-The Explorer is using [Gradle](http://www.gradle.org/) as building tool.
+The Explorer uses [Gradle](http://www.gradle.org/) as build management tool.
 
 ## The project
 Checkout the code:
@@ -15,9 +15,20 @@ Checkout the code:
 git clone git@github.com:Canadensys/canadensys-explorer.git
 ```
 
-Create an Eclipse project:
+## Gradle targets
+### Create an Eclipse project:
 ```bash
 gradle eclipse
+```
+
+Run unit tests:
+```bash
+gradle clean test
+```
+
+Run unit tests:
+```bash
+gradle clean test
 ```
 
 Build the application web application:
