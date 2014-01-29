@@ -20,7 +20,7 @@ Database scripts are available in the [canadensys-data-access](https://github.co
 
 ## Configurations
 1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
-1. The `config/production/version.properties` file is used to store the version of the application. If present, the version of the app will be used to access resources like JavaScript and CSS files. This will force browsers to get the latest version of the files when a new version of the application is deployed.
+1. The `config/production/version.properties` file is used to store the version of the application. This file will be automatically produced by the Gradle script when `buildProduction` target is used. The version of the application will be used to access resources like JavaScript and CSS files. This will force browsers to get the latest version of the files when a new version of the application is deployed.
 1. Change the variable `tiler_domain` to your own domain in the function `setupMap` of the file `map-view.js`.
 
 # Add data
