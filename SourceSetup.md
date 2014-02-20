@@ -1,9 +1,13 @@
 ## Local dependencies
-The Canadensys Explorer relies on some files that are shared among different Canadensys projects. You would need to clone the a repository:
+The Canadensys Explorer relies on some files that are shared among different Canadensys projects. You would need to clone 2 repositories:
 
 canadensys-view-includes
 ```bash
 git clone git@github.com:Canadensys/canadensys-view-includes.git
+```
+canadensys-data-access
+```bash
+git clone git@github.com:Canadensys/canadensys-data-access.git
 ```
 
 ## The project
