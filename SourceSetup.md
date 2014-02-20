@@ -8,6 +8,8 @@ git clone git@github.com:Canadensys/canadensys-view-includes.git
 canadensys-data-access
 ```bash
 git clone git@github.com:Canadensys/canadensys-data-access.git
+cd canadensys-data-access
+mvn install
 ```
 
 ## The project
