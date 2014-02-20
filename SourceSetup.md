@@ -40,7 +40,7 @@ gradle clean --daemon runLocal
 ```
 
 ### Run integration tests
-This target will use the `runLocal` target and run some automated tests in a spawned browser window (Firefox). Firefox must be installed on the machine running the integration tests. Updates of the browser might break some tests(specially when JavaScript is involved).
+This target will use the `runLocal` target and run some automated tests in a spawned browser window (Firefox). Firefox must be installed on the machine running the integration tests. Updates of the browser might break some tests(specially when JavaScript is involved). Sometimes, the Gradle process may failed to stop when the integration tests are completed.
 ```bash
 gradle clean --daemon runIntegrationTest
 ```
