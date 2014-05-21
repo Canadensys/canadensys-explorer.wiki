@@ -1,4 +1,4 @@
-This guide will explains the steps to install the Explorer on your own server. Sadly, this is not as easy as it should be and installing all the software stack can be very time consuming depending of your environment. Try it at your own risk, but you can always contact us.
+This guide will explain the steps to install the Explorer on your own server. Sadly, this is not as easy as it should be and installing all the software stack can be very time consuming depending of your environment. Try it at your own risk, but you can always contact us.
 
 # Dependencies
 In order to properly install the Explorer, you must install and configure the following software:
