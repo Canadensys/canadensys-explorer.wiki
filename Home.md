@@ -7,5 +7,6 @@ The Canadensys Explorer allows you to explore, filter, visualize and download al
 * [Data processing](wiki/data-processing)
 
 ### Technical documentation
+* [Customization](wiki/Customization)
 * [Architecture](wiki/Architecture)
 * [Installation Guide](wiki/Installation-Guide)
