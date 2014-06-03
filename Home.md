@@ -8,5 +8,6 @@ The Canadensys Explorer allows you to explore, filter, visualize and download al
 
 ### Technical documentation
 * [Customization](wiki/Customization)
+* [Internationalized-URLs](wiki/Internationalized-URLs)
 * [Architecture](wiki/Architecture)
 * [Installation Guide](wiki/Installation-Guide)
