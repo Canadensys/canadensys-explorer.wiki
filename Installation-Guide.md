@@ -10,6 +10,7 @@ In order to properly install the Explorer, you must install and configure the fo
 
 ## Map support
 * [Windshaft](https://github.com/Vizzuality/Windshaft) and all dependencies
+* Canadensys [tile-server](https://github.com/Canadensys/tile-server), simple project to use Windshaft.
 
 # Explorer setup
 ## Source
@@ -21,7 +22,6 @@ Database scripts are available in the [canadensys-data-access](https://github.co
 ## Configurations
 1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
 1. The `config/production/version.properties` file is used to store the version of the application. This file will be automatically produced by the Gradle script when `buildProduction` target is used. The version of the application will be used to access resources like JavaScript and CSS files. This will force browsers to get the latest version of the files when a new version of the application is deployed.
-1. Change the variable `tiler_domain` to your own domain in the function `setupMap` of the file `map-view.js`.
 
 # Add data
 The Explorer was built to work with data inserted by the [canadensys-harvester](https://github.com/Canadensys/canadensys-harvester) tool. The Explorer will work regardless the tool used to import the data as long as the database schema and rules are respected.
