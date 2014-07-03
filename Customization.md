@@ -9,3 +9,6 @@ To avoid any conflicts with future pulls to the Explorer code that may overwrite
 
 ## Theme
 The headers and footer fragments and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). This library is 'merged' with the Explorer at compile time. To customize the Explorer, you need to create your own header and footer fragments. We suggested you to start from our theme.
+
+## Adding new language
+Please refer to [Internationalization](wiki/Internationalization) page.
