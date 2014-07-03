@@ -13,4 +13,6 @@ To avoid any conflicts with future pulls to the Explorer code that may overwrite
 For informational purposes, [sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
 
 ## Theme
-The headers and footer fragments and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). This library is 'merged' with the Explorer at compile time. To customize the Explorer, you need to create your own header and footer fragments. We suggested you to start from our theme.
+The headers and footer fragments(theme) and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). The library is a [war overlay](http://maven.apache.org/plugins/maven-war-plugin/overlays.html) which means that it is merged with the Explorer at compile time.
+
+The preferred way to put your own theme on the Explorer is simply to copy and modify our [theme](https://github.com/Canadensys/canadensys-web-theme). Then, you can package it as a war overlay ideally using a different name. You could also put your theme files into the `webapp` folder and update your `layout.ftl` to used them but this might become more difficult to maintain over time.
