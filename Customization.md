@@ -1,8 +1,12 @@
-To set a custom look and feel to the Explorer, you need to define a page layout based on `/src/main/webapp/decorators/layout.ftl`.
+It is possible to change the complete look and feel of the Explorer.
 
-In the current Explorer, this layout is used to render all the pages (except one error page). This layout allows the addition of custom CSS as well as header and footer fragments.
+There is several way you could achieved that but we suggest you [fork our repository](https://help.github.com/articles/fork-a-repo). You would also need some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
 
+## Layout
+The layout defines how to put different parts of a page together. It can be seen a the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layout.ftl`. This layout is used to render all the pages (except one error page). 
+[sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
+To avoid any conflicts with future pulls to the Explorer code that may overwrite a customized layout, create a layout and all new template files in a separate folder. Then, refer to this folder by changing the layout used in `/src/main/webapp/WEB-INF/sitemesh3.xml`.
+
+## Theme
 The Canadensys theme has possible options for customizing the look and feel:
 https://github.com/Canadensys/canadensys-web-theme
-
-To avoid any conflicts with future pulls to the Explorer code that may overwrite a customized layout, create a layout and all new template files in a separate folder. Then, refer to this folder by changing the layout used in `/src/main/webapp/WEB-INF/sitemesh3.xml`.
