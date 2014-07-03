@@ -1,6 +1,9 @@
 It is possible to change the complete look and feel of the Explorer.
 
-There is several way you could achieved that but we suggest you [fork our repository](https://help.github.com/articles/fork-a-repo). You would also need some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
+## Requirements
+* You [forked](https://help.github.com/articles/fork-a-repo) the canadensys-explorer repository.
+* You have tried the build process
+* You have (or you are ready to acquire) some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
 
 ## Layout
 The layout defines how to put different parts of a page together. It can be seen a the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layout.ftl`. This layout is used to render all the pages (except one error page). 
