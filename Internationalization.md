@@ -1,4 +1,13 @@
 # Internationalized URLs
+
+The Explorer can be translated into different languages.
+To achieved that, 2 new files are required to be translated.
+
+* ApplicationResources_<LANG>.properties
+* urlResource_<LANG>.properties
+
+<LANG> represents the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) code for the new language.
+
 The Explorer is using full i18n URLs meaning that, for example, the search page URL is `/en/search` for English and `/fr/rechercher` for French.
 
 ## Details
