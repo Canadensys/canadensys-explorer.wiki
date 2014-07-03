@@ -8,5 +8,4 @@ The layout defines how to put different parts of a page together. It can be seen
 To avoid any conflicts with future pulls to the Explorer code that may overwrite a customized layout, create a layout and all new template files in a separate folder. Then, refer to this folder by changing the layout used in `/src/main/webapp/WEB-INF/sitemesh3.xml`.
 
 ## Theme
-The Canadensys theme has possible options for customizing the look and feel:
-https://github.com/Canadensys/canadensys-web-theme
+The headers and footer fragments and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). This library is 'merged' with the Explorer at compile time. To customize the Explorer, you need to create your own header and footer fragments. We suggested you to start from our theme.
