@@ -1,3 +1,4 @@
+# Internationalized URLs
 The Explorer is using full i18n URLs meaning that, for example, the search page URL is `/en/search` for English and `/fr/rechercher` for French.
 
 ## Details
