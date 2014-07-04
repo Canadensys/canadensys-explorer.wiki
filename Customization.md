@@ -15,7 +15,7 @@ To avoid any conflicts with future pulls to the Explorer code that may overwrite
 ## Theme
 The headers and footer fragments (theme) and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). The library is a [war overlay](http://maven.apache.org/plugins/maven-war-plugin/overlays.html), which means that it is merged with the Explorer at compile time.
 
-The preferred way to put your own theme on the Explorer is to copy and modify our [theme](https://github.com/Canadensys/canadensys-web-theme). Then, you can package it as a war overlay using a different name. You could also put your theme files into the `webapp` folder and update your `layout.ftl` to use them but this might become more difficult to maintain over time.
+The preferred way to put your own theme on the Explorer is to copy and modify our [theme](https://github.com/Canadensys/canadensys-web-theme). Then, you can package it as a war overlay using a different name. While developing your theme you can put your theme files into the `webapp` folder and update your `layout.ftl` to use them but this should not be used after the development to avoid any conflict with future version of the application.
 
 ## WAR overlay explained
 ![WAR overlay example](https://raw.githubusercontent.com/Canadensys/canadensys-explorer/dev/doc/structure/warOverlay.png)
