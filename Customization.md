@@ -6,11 +6,11 @@ It is possible to change the complete look and feel of the Explorer.
 * You have (or you are ready to acquire) some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
 
 ## Layout
-The layout defines how to put different parts of a page together. It can be seen a the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layout.ftl`. This layout is used to render all the pages (except one error page). 
+The layout defines how to put different parts of a page together. It can be seen as the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layout.ftl`. This layout is used to render all pages (except one error page). 
 
 To avoid any conflicts with future pulls to the Explorer code that may overwrite a customized layout, create a layout and all new template files in a separate folder. Then, refer to this folder by changing the layout used in `/src/main/webapp/WEB-INF/sitemesh3.xml`.
 
-For informational purposes, [sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
+[Sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
 
 ## Theme
 The headers and footer fragments(theme) and their associated text are packaged in a library called [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). The library is a [war overlay](http://maven.apache.org/plugins/maven-war-plugin/overlays.html) which means that it is merged with the Explorer at compile time.
