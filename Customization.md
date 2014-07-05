@@ -5,6 +5,9 @@ It is possible to change the complete look and feel of the Explorer.
 * The sources are setup, the tests and build targets are working properly according to the [SourceSetup](SourceSetup) page.
 * You have (or you are ready to acquire) some very basic skills in [Freemarker](http://freemarker.org/), HTML and CSS.
 
+## How it works
+The Canadensys Explorer holds its theme in a different project: [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme). A such approach allows to separate the theme-related files from the main project allowing other projects to use their own 'web-theme' package.
+
 ## Layout
 The layout defines how to put different parts of a page together. It can be seen as the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layout.ftl`. This layout is used to render all pages (except one error page). 
 
