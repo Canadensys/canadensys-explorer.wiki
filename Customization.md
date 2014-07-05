@@ -1,4 +1,4 @@
-It is possible to change the complete look and feel of the Explorer.
+It is possible to customize the look and feel of the Explorer without editing its code.
 
 ## Before you start
 * The canadensys-explorer repository is [forked](https://help.github.com/articles/fork-a-repo).
