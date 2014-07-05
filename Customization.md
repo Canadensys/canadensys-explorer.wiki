@@ -14,7 +14,7 @@ The layout defines how to put different parts of a page together. It can be seen
 
 [Sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
 
-**Important note**: expect 'layout.ftl' to be moved to web-theme: https://github.com/Canadensys/canadensys-explorer/issues/20
+**Important note**: 'layout.ftl' may be moved to web-theme: https://github.com/Canadensys/canadensys-explorer/issues/20
 
 ### Create your web-theme
 The preferred way to put your own theme on the Explorer is to copy and modify our [web-theme](https://github.com/Canadensys/canadensys-web-theme) package. Then, you can package it as a war overlay using a different name. To indicate to the Explorer Gradle script that you want to use your own 'web-theme' package, simply create a file named `theme.gradle` in the `config/gradle` folder. See `config/gradle/default/theme.gradle` for the syntax. Don't forget that the web-theme package must be available in a Maven repository (you can install it in your local repository).
