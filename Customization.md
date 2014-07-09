@@ -10,7 +10,7 @@ The Canadensys Explorer is themed from a different project: [canadensys-web-them
 
 ## More details
 ### Layout
-The layout defines how to put different parts of a page together. It can be seen as the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layouts/canadensys/layout.ftl`. This layout is used to render all pages.
+The layout defines how to put different parts of a page together. It can be seen as the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layouts/canadensys/layout.ftl`. At build time, Gradle will use the `theme.gradle` file to include the specified `layout.ftl`. To add your new `layout.ftl`, create a new file in `/src/main/webapp/decorators/layouts/<your_organization>/layout.ftl` and modify your `theme.gradle` to use it.
 
 [Sitemesh3](https://github.com/sitemesh/sitemesh3) is used to apply the template to all dynamically generated pages.
 
