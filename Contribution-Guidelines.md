@@ -1,8 +1,9 @@
---early draft--
+_**early draft**_
 
 To contribute to the canadensys-explorer project and let other organizations benefit from your work, please follow these guidelines.
 
 # Fork the repository
+See GitHub Help: http://help.github.com/fork-a-repo/
 
 # Work on branch
 To provide a new feature or a bug fix to Canadensys please create a Git branch on your forked repository. This would allow a separation between your contribution and your code base that may include organization specific modifications.
