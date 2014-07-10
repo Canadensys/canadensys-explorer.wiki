@@ -3,7 +3,7 @@ Tested with PostgreSQL 9.1 and 9.3
 ## Installation
 See instruction for your distribution [here](http://www.postgresql.org/download/)
 
-## Create database user
+## Create user and database
 Switch system user to postgres
 ```bash
 sudo su postgres
@@ -13,5 +13,17 @@ CREATE DATABASE dataportal;
 \q
 ```
 
+## Import database structure
+Download database scripts from [here](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence).
+
+Run all of them in psql:
+```bash
+sudo su postgres
+psql -d dataportal -W -f create_occurrence_tables.sql
+\q
+```
+
 ## Allow connections
 Adjust PostgreSQL [pg_hba.conf](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) file to reflect your setup.
+
+
