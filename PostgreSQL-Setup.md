@@ -14,7 +14,7 @@ CREATE DATABASE dataportal;
 ```
 
 ## Import database structure
-Download database scripts from [here](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence).
+Download database scripts from our [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 Run all of them in psql:
 ```bash
