@@ -22,6 +22,8 @@ Tested with node.js version **0.10.21**.
 See how to setup the source code in the [Source setup](https://github.com/Canadensys/canadensys-explorer/wiki/SourceSetup) section.
 
 ## Database setup
+For complete procedure, please refer to [PostgreSQL Setup](https://github.com/Canadensys/canadensys-explorer/wiki/PostgreSQL-Setup) section.
+
 Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 ## Configurations
