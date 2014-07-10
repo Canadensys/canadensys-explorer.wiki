@@ -34,8 +34,8 @@ sudo apt-get install postgresql-9.3-postgis-2.1
 
 Enable PostGIS extension on the database:
 ```bash
-$ sudo su postgres
-$ psql -d dataportal -c "CREATE EXTENSION postgis;"
+sudo su postgres
+psql -d dataportal -c "CREATE EXTENSION postgis;"
 ```
 
 Create geospatial columns in the database structure:
