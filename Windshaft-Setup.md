@@ -25,6 +25,12 @@ NPM (Node Package Manager) is used to download and install node.js applications 
 sudo apt-get install npm
 ```
 
+## Redis
+Windshaft use Redis to keep tiles styling
+```bash
+sudo apt-get install redis-server
+```
+
 ## Windshaft
 Install Windshaft and dependencies:
 ```bash
