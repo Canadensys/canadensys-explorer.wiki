@@ -32,7 +32,7 @@ sudo apt-get install redis-server
 ```
 
 ## Windshaft
-Install Windshaft and dependencies:
+From the folder you want to install node.js applications:
 ```bash
 npm install redis
 npm install underscore
