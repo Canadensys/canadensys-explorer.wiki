@@ -1,4 +1,4 @@
-Tested with PostgreSQL 9.1 and 9.3
+Tested with PostgreSQL 9.1/9.3 and PostGIS 2.1.
 
 ## Installation
 See instruction for your distribution [here](http://www.postgresql.org/download/)
@@ -16,11 +16,31 @@ CREATE DATABASE dataportal;
 ## Import database structure
 Download database scripts from our [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
-Run all of them in psql:
+Import occurrence structure in psql:
 ```bash
 sudo su postgres
 psql -d dataportal -W -f create_occurrence_tables.sql
+psql -d dataportal -W -f create_occurrence_tables_buffer_schema.sql
 \q
+```
+
+## PostGIS
+See instruction for your distribution [here](http://postgis.net/install).
+Example on Ubuntu:
+```bash
+sudo add-apt-repository ppa:ubuntugis/ppa
+sudo apt-get install postgresql-9.3-postgis-2.1
+```
+
+Enable PostGIS extension on the database:
+```bash
+$ sudo su postgres
+$ psql -d dataportal -c "CREATE EXTENSION postgis;"
+```
+
+Create geospatial columns in the database structure:
+```bash
+psql -d dataportal -W -f create_geospatial_columns.sql
 ```
 
 ## Allow connections
