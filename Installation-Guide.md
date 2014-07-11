@@ -12,8 +12,7 @@ In order to properly install the Explorer, you must install and configure the fo
 * [Windshaft](https://github.com/Vizzuality/Windshaft) and all dependencies
 * Canadensys [tile-server](https://github.com/Canadensys/tile-server), simple project to use Windshaft.
 
-Windshaft relies on Node.js and since they are both under rapid development it is a good idea to use a version manager. We strongly advice you use [NVM (Node Version Manager)](https://github.com/creationix/nvm).
-On Ubuntu, you might need to move the NVM line from .profile file to your .bashrc file see [Pull Request #320](https://github.com/creationix/nvm/pull/320).
+For complete procedure, please refer to [Windshaft Setup](https://github.com/Canadensys/canadensys-explorer/wiki/Windshaft-Setup) section.
 
 Tested with node.js version **0.10.21**.
 
