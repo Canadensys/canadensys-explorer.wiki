@@ -44,6 +44,11 @@ psql -d dataportal -W -f create_geospatial_columns.sql
 ```
 
 ## Allow connections
-Adjust PostgreSQL [pg_hba.conf](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) file to reflect your setup.
+Adjust PostgreSQL [pg_hba.conf](http://www.postgresql.org/docs/9.1/static/auth-pg-hba-conf.html) file to reflect your setup. The content of the file will vary depending on the location of the web application and the database. Don't forget that JDBC connects using TCP/IP so your file must have a line to accept those.
 
-
+Example for 127.0.0.1 :
+```
+# IPv4 local connections:
+host    all             all             127.0.0.1/32            md5
+```
+Saying to accept TCP/IP connections from 127.0.0.1 from all users, on all databases using username/password (md5 encrypted).
