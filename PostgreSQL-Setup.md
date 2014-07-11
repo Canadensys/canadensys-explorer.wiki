@@ -53,4 +53,5 @@ host    all             all             127.0.0.1/32            md5
 ```
 Saying to accept TCP/IP connections from 127.0.0.1 from all users, on all databases using username/password (md5 encrypted).
 
-Do not forget that > The first record with a matching connection type, client address, requested database, and user name is used to perform authentication. There is no "fall-through" or "backup": if one record is chosen and the authentication fails, subsequent records are not considered. If no record matches, access is denied.
+Do not forget that
+ > The first record with a matching connection type, client address, requested database, and user name is used to perform authentication. There is no "fall-through" or "backup": if one record is chosen and the authentication fails, subsequent records are not considered. If no record matches, access is denied.
