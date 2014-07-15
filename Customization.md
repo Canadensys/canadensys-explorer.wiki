@@ -11,7 +11,7 @@ The Canadensys Explorer is themed from a different project: [canadensys-web-them
 ## More details
 ### Gradle
 Gradle is responsible to apply your customization to the web application.
-To indicate to the Gradle script in the Explorer codebase that you want to customize the application, create a file named `theme.gradle` in the `config/gradle` folder. This is where you will indicate Gradle which web-theme and layout to use. See `config/gradle/default/theme.gradle` for the syntax.
+To indicate to the Gradle script in the Explorer codebase that you want to customize the application, create a file named `theme.gradle` in the `config/gradle` folder. This is where you will indicate Gradle which web-theme and layout to use. See `config/gradle/canadensys/theme.gradle` for the syntax.
 
 ### Layout
 The layout defines how to put different parts of a page together. It can be seen as the generic skeleton for all generated pages where you specify the main CSS and the header/footer fragments. The Canadensys layout is defined by `/src/main/webapp/decorators/layouts/canadensys/layout.ftl`. To add your new `layout.ftl`, create a new file in `/src/main/webapp/decorators/layouts/<your_organization>/layout.ftl` and modify your `theme.gradle` accordingly.
