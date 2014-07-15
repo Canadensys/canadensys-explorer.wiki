@@ -5,6 +5,7 @@ To achieved that, 2 new files are required to be translated.
 * urlResource_LANG.properties *
 
 LANG represents the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) code for the new language.
+
 \* : inverted properties file. e.g. `value_in_another_language=english_key.`
 
 # Internationalized URLs
