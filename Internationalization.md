@@ -8,6 +8,7 @@ LANG represents the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) code fo
 
 \* : inverted properties file. e.g. `value_in_another_language=english_key.` For full example take a look at the [French URL resource](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/resources/urlResource_fr.properties).
 
+## web-theme
 If you are using your own web-theme, you also need to provided the [resources](https://github.com/Canadensys/canadensys-web-theme/tree/master/src/main/resources) for your theme.
 
 # Internationalized URLs
