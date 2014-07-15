@@ -6,7 +6,7 @@ To achieved that, 2 new files are required to be translated.
 
 LANG represents the [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) code for the new language.
 
-\* : inverted properties file. e.g. `value_in_another_language=english_key.`
+\* : inverted properties file. e.g. `value_in_another_language=english_key.` For full example take a look at the [French URL resource](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/resources/urlResource_fr.properties).
 
 # Internationalized URLs
 The Explorer is using full i18n URLs meaning that, for example, the search page URL is `/en/search` for English and `/fr/rechercher` for French.
