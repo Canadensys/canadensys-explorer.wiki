@@ -16,6 +16,12 @@ CREATE DATABASE dataportal;
 ## Import database structure
 Download database scripts from our [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
 
+```bash
+wget https://raw.githubusercontent.com/Canadensys/canadensys-data-access/master/src/main/resources/script/occurrence/create_occurrence_tables.sql
+wget https://raw.githubusercontent.com/Canadensys/canadensys-data-access/master/src/main/resources/script/occurrence/create_occurrence_tables_buffer_schema.sql
+wget https://raw.githubusercontent.com/Canadensys/canadensys-data-access/master/src/main/resources/script/occurrence/create_geospatial_columns.sql
+```
+
 Import occurrence structure in psql:
 ```bash
 sudo su postgres
