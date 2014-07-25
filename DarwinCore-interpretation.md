@@ -5,14 +5,14 @@ A DarwinCore Archive (Dwc-A) is the main unit of reference in the Explorer becau
 
 # DarwinCore Terms
 ## collection
-A DarwinCore Archive may contain records from multiple collections (e.g. Lepidoptera and Coleoptera collections)
+A DarwinCore Archive may contain records from multiple collections (e.g. botanical or entomological collections).
 
 DarwinCore definition:
 * [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode)
 * [collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID)
 
 ## dataset
-A DarwinCore Archive may contain multiple datasets (e.g. insects survey for 2010 and 2011) and `datasetID` is not globally unique.
+A DarwinCore Archive may contain multiple datasets (e.g. distinct groups of data representing insect surveys conducted in different years) and `datasetID` is not globally unique.
 
 DarwinCore definition:
 * [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID)
