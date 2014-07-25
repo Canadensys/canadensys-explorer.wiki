@@ -13,7 +13,7 @@ A DarwinCore Archive may contain records from multiple collections (e.g. botanic
 ## dataset
 A DarwinCore Archive may contain multiple datasets (e.g. distinct groups of data representing insect surveys conducted in different years) and `datasetID` is not globally unique.
 
-* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID): An identifier for the set of data. May be a global unique identifier or an identifier specific to a collection or institution. **Canadensys recommends using a URL for a collection's web page, which may be the Integrated Publishing Toolkit where the Darwin Core Archive is served**, e.g. http://dataset.canadensys.net/mt-specimens
+* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID): An identifier for the set of data. May be a global unique identifier or an identifier specific to a collection or institution. **Canadensys recommends using a URL for a collection's web page, which may be the Integrated Publishing Toolkit where the Darwin Core Archive is served or a recognized global unique identifier such as a DOI**, e.g. http://dataset.canadensys.net/mt-specimens
 * [datasetName](http://rs.tdwg.org/dwc/terms/index.htm#datasetName): The name identifying the data set from which the record was derived. **Canadensys recommends using the name of the collection along with its coden in brackets,** e.g. Marie-Victorin Herbarium (MT)
 
 ## institution
