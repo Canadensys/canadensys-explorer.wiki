@@ -1,7 +1,0 @@
-## collectionCode
-
-## datasetName
-
-## institutionCode
-
-## associatedSequences
