@@ -23,3 +23,4 @@ A DarwinCore Archive may contain records from multiple institutions. In most cas
 DarwinCore definition:
 * [institutionCode](http://rs.tdwg.org/dwc/terms/index.htm#institutionCode): The name (or acronym) in use by the institution having custody of the object(s) or information referred to in the record. **Canadensys recommends using the name of the institution in full,** e.g. Université de Montréal Biodiversity Centre
 * [institutionID](http://rs.tdwg.org/dwc/terms/index.htm#institutionID): An identifier for the institution having custody of the object(s) or information referred to in the record.
+* [ownerInstitutionCode](http://rs.tdwg.org/dwc/terms/index.htm#ownerInstitutionCode): The name (or acronym) in use by the institution having ownership of the object(s) or information referred to in the record. Canadensys recommends that the institution be written in full, e.g. Université de Montréal Biodiversity Centre
