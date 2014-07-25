@@ -7,20 +7,19 @@ A DarwinCore Archive (Dwc-A) is the main unit of reference in the Explorer becau
 ## collection
 A DarwinCore Archive may contain records from multiple collections (e.g. botanical or entomological collections).
 
-DarwinCore definition:
-* [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode)
-* [collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID)
+* [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode): The name, acronym, coden, or initialism identifying the collection or data set from which the record was derived. **Canadensys recommends that this term is populated with the coden for the collection if known**, e.g. MT 
+* [collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID): An identifier for the collection or dataset from which the record was derived. For physical specimens, the recommended best practice is to use the identifier in a collections registry. e.g. urn:lsid:biocol.org:col:14437
 
 ## dataset
 A DarwinCore Archive may contain multiple datasets (e.g. distinct groups of data representing insect surveys conducted in different years) and `datasetID` is not globally unique.
 
 DarwinCore definition:
-* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID)
-* [datasetName](http://rs.tdwg.org/dwc/terms/index.htm#datasetName)
+* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID): An identifier for the set of data. May be a global unique identifier or an identifier specific to a collection or institution. **Canadensys recommends use of a specific URL that points to the Integrated Publishing Toolkit where the Darwin Core Archive is served served**, e.g. http://dataset.canadensys.net/mt-specimens
+* [datasetName](http://rs.tdwg.org/dwc/terms/index.htm#datasetName): The name identifying the data set from which the record was derived. **Canadensys recommends using the name of the collection along with its coden in brackets,** e.g. Marie-Victorin Herbarium (MT)
 
 ## institution
 A DarwinCore Archive may contain records from multiple institutions. In most cases, `institutionCode` uniquely identifies an institution but this is not a guarantee.
 
 DarwinCore definition:
-* [institutionCode](http://rs.tdwg.org/dwc/terms/index.htm#institutionCode)
-* [institutionID](http://rs.tdwg.org/dwc/terms/index.htm#institutionID)
+* [institutionCode](http://rs.tdwg.org/dwc/terms/index.htm#institutionCode): The name (or acronym) in use by the institution having custody of the object(s) or information referred to in the record. **Canadensys recommends using the name of the institution in full,** e.g. Université de Montréal Biodiversity Centre
+* [institutionID](http://rs.tdwg.org/dwc/terms/index.htm#institutionID): An identifier for the institution having custody of the object(s) or information referred to in the record.
