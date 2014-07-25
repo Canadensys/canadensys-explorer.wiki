@@ -1,4 +1,4 @@
-This page explains the Canadensys specific interpretation of DarwinCore related concepts.
+This page explains the Canadensys specific interpretation of DarwinCore related concepts. The Explorer can includes DarwinCore Archive from various sources and some of DarwinCore terms may be interpreted and/or use differently concepts. Even if we are flexible on most of the concepts, some require more explanations.
 
 # DarwinCore Archive
 A DarwinCore Archive (Dwc-A) is the main unit of work in the Explorer. In absence of accepted global unique ID mechanism we decided to use a combination of source file (Dwc-A) and core ID to uniquely identify a record within the Explorer.
