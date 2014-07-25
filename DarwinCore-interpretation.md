@@ -3,7 +3,7 @@ This page explains the Canadensys-specific interpretation and implementation of 
 # DarwinCore Archive
 A DarwinCore Archive (Dwc-A) is the main unit of reference in the Explorer because the goal is to maintain synchrony with sources that produce these documents. In the absence of an accepted globally unique ID mechanism, we use a combination of source file (Dwc-A) and core ID to uniquely identify a record within the Explorer.
 
-# DarwinCore terms
+# DarwinCore Terms
 ## collection
 A DarwinCore Archive may contain records from multiple collections (e.g. insects survey for 2010 and 2011)
 
