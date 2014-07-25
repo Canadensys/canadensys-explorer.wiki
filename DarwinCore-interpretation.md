@@ -7,14 +7,14 @@ A DarwinCore Archive (Dwc-A) is the main unit of reference in the Explorer becau
 ## collection
 A DarwinCore Archive may contain records from multiple collections (e.g. botanical or entomological collections).
 
-* [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode): The name, acronym, coden, or initialism identifying the collection or data set from which the record was derived. **Canadensys recommends that this term is populated with the coden for the collection if known**, e.g. MT 
+* [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode): The name, acronym, coden, or initialism identifying the collection or data set from which the record was derived. **Canadensys recommends using the coden for the collection if known**, e.g. MT 
 * [collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID): An identifier for the collection or dataset from which the record was derived. For physical specimens, the recommended best practice is to use the identifier in a collections registry. e.g. urn:lsid:biocol.org:col:14437
 
 ## dataset
 A DarwinCore Archive may contain multiple datasets (e.g. distinct groups of data representing insect surveys conducted in different years) and `datasetID` is not globally unique.
 
 DarwinCore definition:
-* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID): An identifier for the set of data. May be a global unique identifier or an identifier specific to a collection or institution. **Canadensys recommends use of a specific URL that points to the Integrated Publishing Toolkit where the Darwin Core Archive is served served**, e.g. http://dataset.canadensys.net/mt-specimens
+* [datasetID](http://rs.tdwg.org/dwc/terms/index.htm#datasetID): An identifier for the set of data. May be a global unique identifier or an identifier specific to a collection or institution. **Canadensys recommends using a URL for a collection's web page, which may be the Integrated Publishing Toolkit where the Darwin Core Archive is served**, e.g. http://dataset.canadensys.net/mt-specimens
 * [datasetName](http://rs.tdwg.org/dwc/terms/index.htm#datasetName): The name identifying the data set from which the record was derived. **Canadensys recommends using the name of the collection along with its coden in brackets,** e.g. Marie-Victorin Herbarium (MT)
 
 ## institution
