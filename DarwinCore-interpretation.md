@@ -6,8 +6,8 @@ A DarwinCore Archive (Dwc-A) is the main unit of work in the Explorer.
 # DarwinCore terms
 ## collection
 DarwinCore definition:
-*[collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode)
-*[collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID)
+* [collectionCode](http://rs.tdwg.org/dwc/terms/index.htm#collectionCode)
+* [collectionID](http://rs.tdwg.org/dwc/terms/index.htm#collectionID)
 
 ## dataset
 DarwinCore definition:
@@ -15,5 +15,5 @@ DarwinCore definition:
 * [datasetName](http://rs.tdwg.org/dwc/terms/index.htm#datasetName)
 
 ## institution
-*[institutionCode](http://rs.tdwg.org/dwc/terms/index.htm#institutionCode)
-*[institutionID](http://rs.tdwg.org/dwc/terms/index.htm#institutionID)
+* [institutionCode](http://rs.tdwg.org/dwc/terms/index.htm#institutionCode)
+* [institutionID](http://rs.tdwg.org/dwc/terms/index.htm#institutionID)
