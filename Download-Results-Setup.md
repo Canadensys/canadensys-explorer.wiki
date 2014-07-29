@@ -4,10 +4,11 @@ To enable this feature in your installation you will need follow these steps.
 * Create a folder on your filesystem to keep the generated content. The system user running Tomcat must have write access in this folder.
 * You need to configure your Apache server to serve your download files directly and bypass Tomcat.
 * Have access to a SMTP server to send emails.
-* File the explorer configuration accordingly.
+* Fill the explorer configuration accordingly.
 
 ## Download Results related configuration
-* `email.hashAddress`: Should a hash of the email be stored in the database or the email in plain text?
+### `email.hashAddress`
+Should a hash of the email be stored in the database or the email in plain text?
 * `email.salt`: If you choose to store a hash, your can optionally give a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) to ensure secure store of the email address. Those addresses are used for statistical reason so we mainly want to know all downloads asked by the same address without knowing the address itself. Note that once you choose your salt, you must keep the same in order to compare with previous download entries.
 * `searchServiceConfig.generatedContentFolder`
 * `searchServiceConfig.publicDownloadURL`
