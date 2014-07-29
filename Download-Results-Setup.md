@@ -9,7 +9,11 @@ To enable this feature in your installation you will need follow these steps.
 ## Download Results related configuration
 ### `email.hashAddress`
 Should a hash of the email be stored in the database or the email in plain text?
-* `email.salt`: If you choose to store a hash, your can optionally give a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) to ensure secure store of the email address. Those addresses are used for statistical reason so we mainly want to know all downloads asked by the same address without knowing the address itself. Note that once you choose your salt, you must keep the same in order to compare with previous download entries.
-* `searchServiceConfig.generatedContentFolder`
-* `searchServiceConfig.publicDownloadURL`
-* `searchServiceConfig.emailFrom`
+### `email.salt`
+If you choose to store a hash, your can optionally give a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) to ensure secure store of the email address. Those addresses are used for statistical reason so we mainly want to know all downloads asked by the same address without knowing the address itself. Note that once you choose your salt, you must keep the same in order to compare with previous download entries.
+### `searchServiceConfig.generatedContentFolder`
+Folder in which generated content (download) should be stored.
+### `searchServiceConfig.publicDownloadURL`
+Public facing URL allowing to access a generated content.
+### `searchServiceConfig.emailFrom`
+Email address to used as `From:` in the email.
