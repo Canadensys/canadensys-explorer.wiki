@@ -6,6 +6,18 @@ To enable this feature in your installation you will need follow these steps.
 * Have access to a SMTP server to send emails.
 * Fill the explorer configuration accordingly.
 
+## Configuring Apache
+You should already have an entry in your Apache configuration to proxy the requests to Tomcat.
+```
+<VirtualHost *:80>
+...
+#let apache serve directly our download files
+Alias /downloads /var/www/myexplorerdata/downloads
+...
+#tell the proxy to ignore /downloads
+ProxyPass /downloads/ !
+```
+
 ## Download Results related configuration
 ### `email.hashAddress`
 Should a hash of the email be stored in the database or the email in plain text?
