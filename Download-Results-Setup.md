@@ -31,3 +31,5 @@ Folder in which generated content (download) should be stored. This should match
 Public facing URL allowing to access a generated content. This should be the full URL matching what is used in the Apache configuration. In our example it would be `http://my.cooldomain.net/downloads/`.
 ### `searchServiceConfig.emailFrom`
 Email address to used as `From:` in the email.
+### `email.templateFolder`
+Optional, overwrite the location of the Freemaker templates used for generating the emails. This is useful if you want to have your own templates.
