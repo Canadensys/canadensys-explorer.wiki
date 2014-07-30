@@ -12,6 +12,8 @@ You should already have an entry in your Apache configuration to proxy the reque
 <VirtualHost *:80>
 ...
 #let apache serve directly our download files
+...
+ServerName my.cooldomain.net
 Alias /downloads /var/www/myexplorerdata/downloads
 ...
 #tell the proxy to ignore /downloads
@@ -24,8 +26,8 @@ Should a hash of the email be stored in the database or the email in plain text?
 ### `email.salt`
 If you choose to store a hash, your can optionally give a [salt](https://en.wikipedia.org/wiki/Salt_(cryptography)) to ensure secure store of the email address. Those addresses are used for statistical reason so we mainly want to know all downloads asked by the same address without knowing the address itself. Note that once you choose your salt, you must keep the same in order to compare with previous download entries.
 ### `searchServiceConfig.generatedContentFolder`
-Folder in which generated content (download) should be stored.
+Folder in which generated content (download) should be stored. This should match what is used in the Apache configuration but it could be a subfolder. In our example it would be '/var/www/myexplorerdata/downloads/'.
 ### `searchServiceConfig.publicDownloadURL`
-Public facing URL allowing to access a generated content.
+Public facing URL allowing to access a generated content. This should be the full URL matching what is used in the Apache configuration. In our example it would be 'http://my.cooldomain.net/downloads/'.
 ### `searchServiceConfig.emailFrom`
 Email address to used as `From:` in the email.
