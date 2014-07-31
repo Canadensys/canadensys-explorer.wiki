@@ -38,10 +38,12 @@ sudo add-apt-repository ppa:ubuntugis/ppa
 sudo apt-get install postgresql-9.3-postgis-2.1
 ```
 
-Enable PostGIS extension on the database:
+## PostgreSQL Extensions
+Enable PostGIS and hstore extensions on the database:
 ```bash
 sudo su postgres
 psql -d dataportal -c "CREATE EXTENSION postgis;"
+psql -d dataportal -c "CREATE EXTENSION hstore;"
 ```
 
 Create geospatial columns in the database structure:
