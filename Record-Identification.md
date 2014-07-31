@@ -3,4 +3,4 @@ Canadensys aggregates records from many Dwc-A documents and yet must faithfully 
 GBIF explained in a [blog post](http://gbif.blogspot.ca/2014/04/ipt-v21.html) why they were moving away of the triplet represented by `institutionCode`, `collectionCode`, and `catalogNumber`:
 > ... is notoriously unstable since the codes are prone to change and in many cases are meaningless for datasets originating from outside of the museum collections community.
 
- The source file (Dwc-A) identifier is assigned by Canadensys when the file is registered for harvest. In most of the cases, the identifier is simply the name of the archive within the targeted IPT (e.g. .../ipt/archive.do?r=**bioug-specimens**). If the name is too vague, tool long or is conflicting with another resource, it could be adjusted by Canadensys.
+ The source file (Dwc-A) identifier is assigned by Canadensys when the file is registered for harvest. In the majority of cases, the identifier is simply the name of the archive within the targeted IPT (e.g. .../ipt/archive.do?r=**bioug-specimens**). If the name is too vague, too long or conflicts with another resource, it could be adjusted by Canadensys.
