@@ -1,0 +1,1 @@
+As explained by this [blog post](http://gbif.blogspot.ca/2014/04/ipt-v21.html) from GBIF.
