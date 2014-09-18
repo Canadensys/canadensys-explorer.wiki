@@ -27,3 +27,7 @@ A DarwinCore Archive may contain records from multiple institutions. In most cas
 
 * [rights](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rights): Information about rights held in and over the resource. Typically, rights information includes a statement about various property rights associated with the resource, including intellectual property rights. **Canadensys [recommends CC0](http://www.canadensys.net/2012/why-we-should-publish-our-data-under-cc0) along with a URL to expected community norms,** e.g. http://creativecommons.org/publicdomain/zero/1.0/ & http://www.canadensys.net/norms
 * [rightsHolder](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:rightsHolder): A person or organization owning or managing rights over the resource. **Canadensys recommends stating who or what organization waived their rights to the data,** e.g. Université de Montréal Biodiversity Centre
+
+## event
+* [verbatimEventDate](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:verbatimEventDate): Information about the date as it was originally represented (e.g. on the label).
+* [year](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:year),[month](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:month),[day](http://rs.tdwg.org/dwc/terms/index.htm#dcterms:day):
