@@ -31,9 +31,9 @@ Database scripts are available in the [canadensys-data-access](https://github.co
 1. Enable the logging, this might be useful if the application is not working as expected. Create the file `src/main/resources/log4j.properties` based on the `log4j.properties.example` file.
 
 ## Enable Windshaft to serve tiles
-1. Clone Canadensys [tile-server](https://github.com/Canadensys/tile-server) project to use your Windshaft installation.
+1. Clone Canadensys [tile-server](https://github.com/Canadensys/tile-server) project to use your Windshaft installation inside your `node_modules/windshaft/node_modules` folder.
 1. Edit the file `config.json` to access your database.
-1. Start the application : `# node tile-server.js`
+1. Start the application : `# node node_modules/windshaft/node_modules/tile-server.js`
 
 # Add data
 The Explorer was built to work with data inserted by the [canadensys-harvester](https://github.com/Canadensys/canadensys-harvester) tool. The Explorer will work regardless the tool used to import the data as long as the database schema and rules are respected.
