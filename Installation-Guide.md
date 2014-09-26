@@ -30,6 +30,11 @@ Database scripts are available in the [canadensys-data-access](https://github.co
 1. The `config/production/version.properties` file is used to store the version of the application. This file will be automatically produced by the Gradle script when `buildProduction` target is used. The version of the application will be used to access resources like JavaScript and CSS files. This will force browsers to get the latest version of the files when a new version of the application is deployed.
 1. Enable the logging, this might be useful if the application is not working as expected. Create the file `src/main/resources/log4j.properties` based on the `log4j.properties.example` file.
 
+## Enable Windshaft to serve tiles
+1. Clone Canadensys [tile-server](https://github.com/Canadensys/tile-server) project to use your Windshaft installation.
+1. Edit the file `config.json` to access your database.
+1. Start the application : `# node tile-server.js`
+
 # Add data
 The Explorer was built to work with data inserted by the [canadensys-harvester](https://github.com/Canadensys/canadensys-harvester) tool. The Explorer will work regardless the tool used to import the data as long as the database schema and rules are respected.
 If you are confident about your data there is an alternative. You can use the [DarwinCoreArchive2SQL](http://code.google.com/p/canadensys/wiki/dwca2sql) tool to transfer you DarwinCore archive into the `occurrence_raw` table but you will have to write a simple program to fill the `occurrence` table. All the methods are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/) project to load the raw model and save the occurrence model.
