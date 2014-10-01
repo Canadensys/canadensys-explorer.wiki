@@ -16,7 +16,7 @@ git clone git@github.com:Canadensys/canadensys-explorer.git
 
 ## Gradle
 The Explorer uses [Gradle](http://www.gradle.org/) as build management tool.
-The build has been tested with Gradle 1.10.
+The build has been tested with Gradle 2.1.
 
 ## Gradle targets
 ### Create Eclipse project
