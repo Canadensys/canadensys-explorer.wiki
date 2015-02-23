@@ -1,13 +1,3 @@
-## Local dependencies
-The Canadensys Explorer relies on another Canadensys project that would needed to clone:
-
-canadensys-data-access
-```bash
-git clone git@github.com:Canadensys/canadensys-data-access.git
-cd canadensys-data-access
-mvn install
-```
-
 ## The project
 Checkout the code:
 ```bash
