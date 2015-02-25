@@ -23,7 +23,7 @@ See how to setup the source code in the [Source setup](https://github.com/Canade
 ## Database setup
 For complete procedure, please refer to [PostgreSQL Setup](https://github.com/Canadensys/canadensys-explorer/wiki/PostgreSQL-Setup) section.
 
-Database scripts are available in the [canadensys-data-access](https://github.com/Canadensys/canadensys-data-access/tree/master/src/main/resources/script/occurrence) project.
+Database scripts are available in the [liger-data-access](https://github.com/WingLongitude/liger-data-access/tree/master/src/main/resources/script/occurrence) project.
 
 ## Configurations
 1. Create the file `config/production/portal-config.properties` based on the `portal-config.properties.example` file.
