@@ -10,7 +10,7 @@ The Canadensys Explorer is themed from a different project: [canadensys-web-them
 
 ## More details
 ### Create your web-theme
-The preferred method to use your custom theme on the Explorer is to copy and modify our [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme) package. Then, you can package it as a war overlay using a different name. Do not forget that the web-theme package must be available in a Maven repository (you can install it in your local repository).
+The preferred method to use your custom theme on the Explorer is to copy and modify our [canadensys-web-theme](https://github.com/Canadensys/canadensys-web-theme) package. Then, you can package it as a war overlay using a different name. Do not forget that the web-theme package must be available in a Maven repository (you can install it in your local repository). More information about creating your own theme is available [here](https://github.com/Canadensys/canadensys-web-theme/wiki/Create-your-own-theme).
 
 _While developing your theme you can put your theme files into the `webapp` folder and update your `layout.ftl`. This practise should not be done in a production environment to avoid any conflict with future versions of the application._
 ### Layout
