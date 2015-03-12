@@ -20,7 +20,7 @@ The layout defines how to put different parts of a page together. It can be seen
 
 ### Gradle
 Gradle is responsible to apply your customization to the web application.
-To indicate to the Gradle script in the Explorer codebase that you want to customize the application, create a file named `theme.gradle` in the `config/gradle` folder. This is where you will indicate Gradle which web-theme and layout to use. The following sections should be replaced with the same values used in your web-theme. Replace the `<groupId>`, `<artifactId>`, `<version>` by the value used in your web-theme pom.xml file.
+To indicate to the Gradle script in the Explorer codebase that you want to customize the application, create a file named `theme.gradle` in the `config/gradle` folder. This is where you will indicate Gradle which web-theme and layout to use. The following sections should be replaced with the same values used in your web-theme. Replace the `<groupId>`, `<artifactId>`, `<version>` by the values used in your web-theme pom.xml file.
 
 ```
 ext {
