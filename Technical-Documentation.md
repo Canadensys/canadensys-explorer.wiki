@@ -18,7 +18,7 @@ This option allows filter value to use operator like 'starts with', 'contains' o
 ## Prerequisites
 * Ensure the field you want to add a filter on is available in [OccurrenceModel](https://github.com/WingLongitude/liger-data-access/blob/master/src/main/java/net/canadensys/dataportal/occurrence/model/OccurrenceModel.java) class.
 * Ensure this field is properly filled by lontra [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java) class.
-* If you plan your new filter to support option like 'Suggestion' or 'Selection List' the field must also be in the UniqueValue table. To add it see lontra [ComputeUniqueValueTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/ComputeUniqueValueTask.java).
+* If you plan your new filter to support option like 'Suggestion' or 'Selection List' the field must also be in the `unique_values` table. To add it see lontra [ComputeUniqueValueTask](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/task/ComputeUniqueValueTask.java).
 
 ## Procedure
 * Add your new filter identification to [SearchServiceConfig](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/SearchServiceConfig.java) SearchableFieldEnum enum and assign an unused id.
