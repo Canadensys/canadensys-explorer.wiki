@@ -1,9 +1,20 @@
 _This section includes documentation for developers who wants to modify the Explorer source code._
 
-# Type of filters
-/ws/getpossiblevalues
-# How to add new filter
+# Filters definition
+## Types
+The basic type of filters are defined in the [SearchableFieldTypeEnum](https://github.com/WingLongitude/liger-data-access/blob/master/src/main/java/net/canadensys/query/SearchableFieldTypeEnum.java) class of the liger-data-access project.
 
+## Options
+The Explorer supports options on filters as defined in the class [OccurrenceSearchableField](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/OccurrenceSearchableField.java)
+
+### Suggestion support
+This option allows filter to support autocomplete using the webservice `/ws/livesearch`.
+### SelectionList support
+This option allows filter value to be selected from a list of all possible values using he webservice `/ws/getpossiblevalues`.
+### Partial match support
+This option allows filter value to use operator like 'starts with', 'contains' or 'ends with'.
+
+# How to add new filter
 ## Prerequisites
 * Ensure the field you want to add a filter on is available in [OccurrenceModel](https://github.com/WingLongitude/liger-data-access/blob/master/src/main/java/net/canadensys/dataportal/occurrence/model/OccurrenceModel.java) class.
 * Ensure this field is properly filled by lontra [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java) class.
