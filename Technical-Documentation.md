@@ -1,4 +1,7 @@
 _This section includes documentation for developers who wants to modify the Explorer source code._
+
+# Type of filters
+/ws/getpossiblevalues
 # How to add new filter
 
 ## Prerequisites
@@ -8,5 +11,5 @@ _This section includes documentation for developers who wants to modify the Expl
 ## Procedure
 * Add your new filter identification to [SearchServiceConfig](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/SearchServiceConfig.java) SearchableFieldEnum enum and assign an unused id.
 * Add your new filter to the SEARCHABLE_FIELD_MAP map of [SearchServiceConfig](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/SearchServiceConfig.java) constructor.
-* [OccurrenceSearchableFieldBuilder](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/OccurrenceSearchableFieldBuilder.java) is used to build your new filter OccurrenceSearchableField object and indicate how it can be used: operators, link to database field, should it be choose from a list ...
-* Enable the filter in the search panel in the [control.ftl](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/webapp/WEB-INF/view/inc/control.ftl) file.
+* [OccurrenceSearchableFieldBuilder](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/OccurrenceSearchableFieldBuilder.java) is used to build your new filter `OccurrenceSearchableField` object and indicate how it can be used: operators, link to database field, should it be choose from a list ...
+* Enable the filter in the search panel in the [control.ftl](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/webapp/WEB-INF/view/inc/control.ftl) file. Use the Freemarker variable `availableFilters` e.g. `<option value="${page.availableFilters.YOUR_FILER_NAME}">`.
