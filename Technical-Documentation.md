@@ -5,4 +5,6 @@ _This section includes documentation for developers who wants to modify the Expl
 * Ensure the field you want to add a filter on is available in [OccurrenceModel](https://github.com/WingLongitude/liger-data-access/blob/master/src/main/java/net/canadensys/dataportal/occurrence/model/OccurrenceModel.java) class.
 * Ensure this field is properly filled by lontra [OccurrenceProcessor](https://github.com/WingLongitude/lontra-harvester/blob/master/lontra-harvester-lib/src/main/java/net/canadensys/harvester/occurrence/processor/OccurrenceProcessor.java) class.
 
-Classes involved : SearchServiceConfig, OccurrenceSearchableFieldBuilder
+## Procedure
+* Add your new filter identification to [SearchServiceConfig](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/SearchServiceConfig.java) SearchableFieldEnum enum and assign an unused id.
+* Add your new filter to [SearchServiceConfig](https://github.com/Canadensys/canadensys-explorer/blob/master/src/main/java/net/canadensys/dataportal/occurrence/search/config/SearchServiceConfig.java) constructor.
