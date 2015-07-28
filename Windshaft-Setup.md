@@ -14,7 +14,7 @@ sudo apt-get install libmapnik-dev
 ## Node.js
 Tested with node.js version 0.10.21.
 
-Windshaft relies on Node.js and since they are both under rapid development it is a good idea to use a version manager. We strongly advise use of NVM (Node Version Manager). On Ubuntu, you might need to move the NVM line from .profile file to your .bashrc file see Pull Request #320.
+Windshaft relies on Node.js and since they are both under rapid development it is a good idea to use a version manager. We strongly advise use of [NVM](https://github.com/creationix/nvm) (Node Version Manager). On Ubuntu, you might need to move the NVM line from .profile file to your .bashrc file see Pull Request #320.
 ```bash
 nvm install 0.10.21
 ```
