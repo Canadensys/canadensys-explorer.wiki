@@ -1,4 +1,4 @@
-The Explorer permits downloads as DarwinCore Archives for the results of queries.
+The Explorer permits [downloads as DarwinCore Archives](Download-Result) for the results of queries.
 To enable this feature in your installation you need to follow these steps.
 
 * Create a folder in your filesystem to keep the generated content. The system user running Tomcat must have write access to this folder.
@@ -33,3 +33,5 @@ Folder in which generated content (download) should be stored. This should match
 Public facing URL allowing access to generated content. This should be the full URL matching what is used in the Apache configuration. In our example it would be `http://my.cooldomain.net/downloads/`.
 ### `searchServiceConfig.emailFrom`
 Email address used in `From:` for email messages.
+
+back to [Installation Guide](Installation-Guide)
